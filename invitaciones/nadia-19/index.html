@@ -1,0 +1,95 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fiesta sorpresa · 19 años de Nadia Berenice</title><meta name="description" content="Shhh… es una sorpresa. Domingo 6 de diciembre, 4:00 pm, en Laymon. Abre tu invitación."><meta name="robots" content="noindex">
+<meta property="og:title" content="Fiesta sorpresa · 19 años de Nadia Berenice"><meta property="og:description" content="Shhh… es una sorpresa. Domingo 6 de diciembre, 4:00 pm, en Laymon. Abre tu invitación."><meta property="og:image" content="https://www.laymonpizzeria.com/invitaciones/nadia-19/og.png"><meta property="og:type" content="website">
+<meta name="theme-color" content="#0C0B0B">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chelsea+Market&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Brick;src:url(Brick.woff) format('woff');font-display:swap}
+:root{--r:#EA1D3B;--t:#0C0B0B;--p:#FFFDFA}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:var(--t);color:var(--p);font-family:'Chelsea Market',cursive;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+.esc{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:24px;text-align:center;z-index:5;transition:opacity .5s,visibility .5s}
+.esc img.f{width:170px;animation:asoma 2.4s ease-in-out infinite}
+.esc .sh{font-size:15px;letter-spacing:.3em;text-transform:uppercase;color:#bdb6ae}
+.esc h1{font-weight:400;font-size:30px;line-height:1.25;max-width:320px}
+.btn{font-family:Brick,'Chelsea Market';font-size:30px;background:var(--r);color:var(--p);border:0;border-radius:14px;padding:16px 30px 12px;cursor:pointer;box-shadow:0 6px 0 #8f0f22;animation:late 1.6s ease-in-out infinite}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #8f0f22}
+.esc .ps{font-size:12px;color:#8a837c}
+.abierta .esc{opacity:0;visibility:hidden}
+.telon{position:fixed;inset:0;background:var(--r);clip-path:circle(0% at 50% 60%);transition:clip-path .9s cubic-bezier(.7,0,.2,1);z-index:1}
+.abierta .telon{clip-path:circle(150% at 50% 60%)}
+main{position:relative;z-index:2;min-height:100%;display:flex;flex-direction:column;align-items:center;padding:42px 20px 40px;text-align:center;visibility:hidden}
+.abierta main{visibility:visible}
+main>*{opacity:0;transform:translateY(24px)}
+.abierta main>*{animation:sube .7s cubic-bezier(.2,.8,.2,1) forwards}
+.logo{height:44px;filter:brightness(0) invert(1)}
+.sh2{margin-top:22px;font-size:14px;letter-spacing:.28em;text-transform:uppercase}
+.edad{font-family:Brick;font-size:min(46vw,240px);line-height:.9;margin-top:8px}
+.abierta .edad{animation:golpe .9s cubic-bezier(.2,1.6,.4,1) forwards}
+.anos{font-size:44px;letter-spacing:.06em;line-height:1}
+.para{margin-top:22px;font-size:20px;color:var(--t)}
+.nom{font-size:min(12vw,64px);line-height:1.05;margin-top:2px}
+.fant{width:150px;margin:18px 0 -6px;position:relative;z-index:1}
+.abierta .fant{animation:salta 1.1s cubic-bezier(.2,1.4,.4,1) forwards}
+.foto{width:min(82vw,380px);margin:10px 0 -18px;position:relative;z-index:1;filter:drop-shadow(0 10px 18px rgba(0,0,0,.25))}
+.abierta .foto{animation:foto 1.2s cubic-bezier(.2,1.5,.4,1) forwards}
+@keyframes foto{0%{opacity:0;transform:scale(.2) rotate(-25deg)}70%{opacity:1;transform:scale(1.06) rotate(3deg)}to{opacity:1;transform:rotate(-2deg)}}
+.tarj{background:var(--t);border-radius:18px;padding:24px 22px;width:100%;max-width:420px;text-align:left}
+.tarj small{display:block;color:var(--r);font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-top:16px}
+.tarj small:first-child{margin-top:0}
+.tarj b{display:block;font-weight:400;font-size:24px;line-height:1.2;margin-top:3px}
+.tarj span{display:block;font-size:14px;color:#bdb6ae;margin-top:2px}
+.acc{display:grid;gap:10px;width:100%;max-width:420px;margin-top:14px}
+.acc a{display:block;text-align:center;text-decoration:none;color:var(--t);background:var(--p);border-radius:14px;padding:14px;font-size:17px}
+.nota{margin-top:20px;font-size:17px;max-width:320px}
+.pie{margin-top:26px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.75}
+.conf{position:fixed;inset:0;pointer-events:none;z-index:3;overflow:hidden}
+.conf i{position:absolute;top:-20px;width:9px;height:15px;opacity:0}
+.abierta .conf i{animation:cae linear forwards}
+@keyframes asoma{0%,100%{transform:translateY(8px) rotate(-3deg)}50%{transform:translateY(-6px) rotate(3deg)}}
+@keyframes late{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+@keyframes sube{to{opacity:1;transform:none}}
+@keyframes golpe{0%{opacity:0;transform:scale(2.4) rotate(-8deg)}to{opacity:1;transform:none}}
+@keyframes salta{0%{opacity:0;transform:translateY(80px) rotate(-20deg)}to{opacity:1;transform:none}}
+@keyframes cae{0%{opacity:1;transform:translateY(0) rotate(0)}to{opacity:1;transform:translateY(110vh) rotate(720deg)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.abierta main>*{opacity:1;transform:none}.conf{display:none}}
+</style></head><body>
+<section class="esc" aria-live="polite">
+  <img class="f" src="agachado.png" alt="">
+  <p class="sh">Shhh… es secreto</p>
+  <h1>Te invitamos a algo que nadie más debe saber</h1>
+  <button class="btn" id="abrir" type="button">ÁBRELA</button>
+  <p class="ps">Y no se la reenvíes a la festejada.</p>
+</section>
+<div class="telon" aria-hidden="true"></div>
+<div class="conf" aria-hidden="true" id="conf"></div>
+<main>
+  <img class="logo" src="laymon-rojo.svg" alt="Laymon" style="animation-delay:.5s">
+  <p class="sh2" style="animation-delay:.6s">¡Sorpresa!</p>
+  <div class="edad" style="animation-delay:.75s">19</div>
+  <div class="anos" style="animation-delay:1s">AÑOS</div>
+  <p class="para" style="animation-delay:1.15s">fiesta sorpresa para</p>
+  <p class="nom" style="animation-delay:1.3s">Nadia Berenice</p>
+  <img class="foto" src="nadia-19-foto.webp" alt="Nadia Berenice" style="animation-delay:1.45s">
+  <div class="tarj" style="animation-delay:1.6s">
+    <small>Cuándo</small><b>Domingo 6 de diciembre</b>
+    <small>A qué hora</small><b>4:00 pm</b>
+    <small>Dónde</small><b>Laymon Pizzería Artesanal</b><span>C. Belisario Domínguez 38, San Francisco Coacalco</span>
+  </div>
+  <div class="acc" style="animation-delay:1.75s">
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=19.6324866,-99.1082052" target="_blank" rel="noopener">Cómo llegar</a>
+    <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Fiesta%20sorpresa%20%C2%B7%2019%20a%C3%B1os%20de%20Nadia%20Berenice&amp;dates=20261206T220000Z/20261207T020000Z&amp;location=Laymon%20Pizzer%C3%ADa%20Artesanal%2C%20C.%20Belisario%20Dom%C3%ADnguez%2038%2C%20San%20Francisco%20Coacalco&amp;details=Es%20sorpresa%3A%20no%20le%20digas%20nada.%20Llega%2015%20min%20antes%20y%20no%20sueltes%20la%20sopa." target="_blank" rel="noopener">Guardar en mi calendario</a>
+  </div>
+  <p class="nota" style="animation-delay:1.9s">Llega 15 min antes y no sueltes la sopa.</p>
+  <p class="pie" style="animation-delay:2s">Laymon Pizzería Artesanal · Coacalco</p>
+</main>
+<script>
+(function(){
+  var b=document.body,c=document.getElementById('conf'),col=['#FFFDFA','#0C0B0B','#FFFDFA','#ffd2d9'];
+  for(var k=0;k<60;k++){var i=document.createElement('i');i.style.left=Math.random()*100+'%';i.style.background=col[k%4];i.style.animationDuration=(2.2+Math.random()*2.2)+'s';i.style.animationDelay=(.4+Math.random()*.9)+'s';c.appendChild(i)}
+  document.getElementById('abrir').addEventListener('click',function(){b.classList.add('abierta');window.scrollTo(0,0);setTimeout(function(){document.documentElement.style.background=b.style.background='#EA1D3B'},900)});
+})();
+</script>
+</body></html>
